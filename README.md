@@ -22,7 +22,14 @@ complex behavior feel immediate. I care about the details that decide whether a
 prototype becomes something people depend on — clean boundaries, streaming that
 doesn't stall, and failure paths that are explicit.
 
-## Open-source work
+Right now that looks like documentation, CI, and localization work in open-source
+projects alongside agentic and full-stack builds. I like teams that move fast and
+care whether the thing still works after the demo.
+
+## Selected OSS work
+
+I contribute to projects I use and build with — mostly documentation, CI,
+localization, and edge cases that only show up in production.
 
 | Project | Contributions | Links |
 | --- | --- | --- |
@@ -42,24 +49,45 @@ doesn't stall, and failure paths that are explicit.
 
 ## Selected builds
 
-| Project | What it is |
-| --- | --- |
-| **[TalentIQ AI Assistant](https://github.com/coughlmao/TalentIQ-AI-Assistant-LangGraph-FastAPI)** | Standalone AI backend orchestrating intent routing, context prep, retrieval, tool execution, and Gemini responses streamed over SSE — with an external code-execution API for AI-assisted debugging. Stack: Python, FastAPI, LangGraph, LangChain, Gemini, SSE, RAG. |
-| **[Talent IQ Interview Platform](https://github.com/coughlmao/MERN-Interview-Platform-talent-IQ)** | Live coding interview platform with video calls, chat, and sandboxed code execution in a Monaco editor. Stack: TypeScript, MERN, React Query, Clerk, Stream, Inngest, Monaco Editor. |
-| **[Task Manager](https://github.com/Neeraj111010/Task-Manager)** | Collaborative team build for assigning tasks, tracking progress, and generating reports, with JWT authentication and role-based access control. Stack: Node.js, Express, MongoDB, JWT, RBAC, React. |
+**TalentIQ AI Assistant** — A standalone AI backend for AI-assisted debugging:
+intent routing, context prep, retrieval, tool execution, and streamed Gemini
+responses, with a code-execution API for real program output.
+
+**Talent IQ Interview Platform** — A live coding interview platform with video
+calls, chat, and sandboxed code execution in a Monaco editor, built for smooth
+real-time sessions.
+
+**Task Manager** — A collaborative team app for assigning tasks, tracking progress,
+and generating reports, with JWT authentication and role-based access control.
 
 ## Toolbox
 
-The stack I reach for, and what I use it for.
+A quick map of the stack I reach for.
 
-| Layer | Tools | What it's for |
-| --- | --- | --- |
-| Backend & APIs | Python, FastAPI, Node.js, Express, NestJS, REST, OpenAPI/Swagger, SSE | Modular services, real-time streaming, and documented APIs |
-| Gen AI & LLMs | LangGraph, LangChain, LangSmith, Gemini, RAG, embeddings, tool calling, structured outputs, evals, guardrails, MCP, multi-agent workflows | Intent routing, retrieval, tool execution, evaluation, and safe agent behavior |
-| Frontend | React, TypeScript, JavaScript, Tailwind CSS, Monaco Editor, React Query | Product UI, collaborative editors, and server-state handling |
-| Data | PostgreSQL, MongoDB, Redis, ChromaDB, SQL | Transactional data, caching, and vector retrieval |
-| Testing & quality | pytest, Vitest, CI, error handling, observability-minded debugging | Reproducible checks and failure paths that hold up |
-| Shipping | Docker, GitHub Actions, deployment | Packaging, automation, and repeatable releases |
+<p align="center">
+  <img alt="Python" height="22" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+  <img alt="FastAPI" height="22" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white">
+  <img alt="Node.js" height="22" src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white">
+  <img alt="React" height="22" src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61dafb">
+  <img alt="TypeScript" height="22" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white">
+  <img alt="MongoDB" height="22" src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white">
+  <img alt="PostgreSQL" height="22" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white">
+  <img alt="Docker" height="22" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">
+</p>
+
+| Layer | Tools |
+| --- | --- |
+| Backend & APIs | Python, FastAPI, Node.js, Express, NestJS, REST, OpenAPI/Swagger, SSE |
+| Gen AI & LLMs | LangGraph, LangChain, LangSmith, Gemini, RAG, embeddings, tool calling, structured outputs, evals, guardrails, MCP, multi-agent workflows |
+| Frontend | React, TypeScript, JavaScript, Tailwind CSS, Monaco Editor, React Query |
+| Data | PostgreSQL, MongoDB, Redis, ChromaDB, SQL |
+| Testing & quality | pytest, Vitest, CI, error handling, observability-minded debugging |
+| Shipping | Docker, GitHub Actions, deployment |
+
+## Recognition
+
+- **Hacktoberfest 2026** — Completionist and Completionist++ (21 of 29 stickers; completion and DEV badges).
+- [24 Pull Requests 2026](https://24pullrequests.com/users/coughlmao) — 10 contributions during the holiday season.
 
 ## Get in touch
 
