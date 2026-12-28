@@ -41,20 +41,11 @@ A quick map of the stack I reach for.
   <img alt="PostgreSQL" height="22" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white">
   <img alt="Redis" height="22" src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white">
   <img alt="Docker" height="22" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">
-</p>
-
-<p><strong>AI, tooling &amp; testing</strong></p>
-
-<p align="center">
-  <img alt="GitHub Actions" height="32" src="https://cdn.simpleicons.org/githubactions/2088FF">
-  <img alt="LangGraph" height="32" src="https://cdn.simpleicons.org/langgraph/7FC8FF">
-  <img alt="LangChain" height="32" src="https://cdn.simpleicons.org/langchain/7FC8FF">
-  <img alt="Ollama" height="32" src="https://cdn.simpleicons.org/ollama/8B949E">
-  <img alt="ChromaDB" height="22" src="https://img.shields.io/badge/ChromaDB-FF5B00?style=flat">
-  <img alt="Git" height="32" src="https://cdn.simpleicons.org/git/F03C2E">
-  <img alt="GitHub" height="32" src="https://cdn.simpleicons.org/github/8B949E">
-  <img alt="Vitest" height="32" src="https://cdn.simpleicons.org/vitest/00FF74">
-  <img alt="Pytest" height="32" src="https://cdn.simpleicons.org/pytest/0A9EDC">
+  <img alt="GitHub Actions" height="22" src="https://img.shields.io/badge/GitHub%20Actions-20232A?style=flat&logo=githubactions&logoColor=2088FF">
+  <img alt="Git" height="22" src="https://img.shields.io/badge/Git-F03C2E?style=flat&logo=git&logoColor=white">
+  <img alt="GitHub" height="22" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white">
+  <img alt="Vitest" height="22" src="https://img.shields.io/badge/Vitest-00FF74?style=flat&logo=vitest&logoColor=000000">
+  <img alt="Pytest" height="22" src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white">
 </p>
 
 | Category | Tools |
@@ -67,8 +58,6 @@ A quick map of the stack I reach for.
 | Databases & Vector Stores | MongoDB, PostgreSQL, Redis, ChromaDB |
 | DevOps & Tools | Git, GitHub, GitHub Actions, Docker |
 | Testing | Vitest, pytest |
-
-**AI agents & workflow:** OpenCode · Kilo Code · Google Antigravity · GitHub Copilot in VS Code Chat
 
 ## Selected builds
 
