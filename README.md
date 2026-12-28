@@ -12,7 +12,7 @@ Kerala, India · [Portfolio](https://coughlmao.github.io/Portfolio-Website) ·
 [LinkedIn](https://www.linkedin.com/in/mohit-anand-560698231) ·
 [Email](mailto:anandm.mohit@gmail.com)
 
-![contributions](https://img.shields.io/badge/339-contributions-blue?style=flat-square)
+![contributions](https://img.shields.io/badge/300%2B-contributions-blue?style=flat-square)
 ![OSS items](https://img.shields.io/badge/30-OSS%20items-green?style=flat-square)
 ![completed](https://img.shields.io/badge/25-completed-blue?style=flat-square)
 ![in review](https://img.shields.io/badge/5-in%20review-yellow?style=flat-square)
