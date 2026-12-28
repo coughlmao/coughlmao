@@ -9,7 +9,7 @@ Kerala, India · [Portfolio](https://coughlmao.github.io/Portfolio-Website) ·
 [LinkedIn](https://www.linkedin.com/in/mohit-anand-560698231) ·
 [Email](mailto:anandm.mohit@gmail.com)
 
-346 contributions in the last year · 30 OSS items tracked · 25 completed · 5 in review
+339 contributions in the last year · 30 OSS items tracked · 25 completed · 5 in review
 
 </div>
 
