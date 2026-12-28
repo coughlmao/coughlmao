@@ -19,9 +19,9 @@
     <path d="M200 0V320M400 0V320M600 0V320M800 0V320M1000 0V320"/>
   </g>
   <rect x="80" y="76" width="330" height="34" rx="17" fill="#0d1b2a" stroke="#1f6feb"/>
-  <text x="245" y="99" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#79c0ff">BACKEND · GEN AI · FULL-STACK</text>
+  <text x="245" y="99" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#79c0ff">BACKEND · GEN AI · FULLSTACK</text>
   <text x="80" y="180" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="62" font-weight="700" fill="#e6edf3">Mohit Anand</text>
-  <text x="80" y="226" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="23" fill="#9da7b3">Backend &amp; Gen AI Developer · Full-Stack Capable</text>
+  <text x="80" y="226" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="23" fill="#9da7b3">Backend &amp; Gen AI Developer · Fullstack</text>
   <text x="80" y="268" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" fill="#7d8590">Backend services, LangGraph agents, and real-time streaming pipelines.</text>
   <rect x="80" y="294" width="140" height="4" rx="2" fill="url(#accent)"/>
 </svg>

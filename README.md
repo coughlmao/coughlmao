@@ -6,7 +6,7 @@
 
 # Mohit Anand
 
-**Backend & Gen AI Developer · Full-Stack Capable**
+**Backend & Gen AI Developer · Fullstack**
 
 Kochi, India · [Portfolio](https://coughlmao.github.io/Portfolio-Website) ·
 [LinkedIn](https://www.linkedin.com/in/mohit-anand-560698231) ·
@@ -21,6 +21,51 @@ reliably, agents that route, retrieve, and execute tools, and interfaces that ma
 complex behavior feel immediate. I care about the details that decide whether a
 prototype becomes something people depend on — clean boundaries, streaming that
 doesn't stall, and failure paths that are explicit.
+
+## Skills
+
+A quick map of the stack I reach for.
+
+<p align="center">
+  <img alt="Python" height="22" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+  <img alt="FastAPI" height="22" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white">
+  <img alt="NestJS" height="22" src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white">
+  <img alt="Node.js" height="22" src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white">
+  <img alt="Express" height="22" src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white">
+  <img alt="React" height="22" src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61dafb">
+  <img alt="TypeScript" height="22" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white">
+  <img alt="MongoDB" height="22" src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white">
+  <img alt="PostgreSQL" height="22" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white">
+  <img alt="Redis" height="22" src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white">
+  <img alt="Docker" height="22" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">
+  <img alt="GitHub Actions" height="22" src="https://img.shields.io/badge/GitHub%20Actions-20232A?style=flat&logo=githubactions&logoColor=white">
+  <img alt="LangGraph" height="22" src="https://img.shields.io/badge/LangGraph-1C1C1C?style=flat&logo=langgraph&logoColor=white">
+  <img alt="LangChain" height="22" src="https://img.shields.io/badge/LangChain-1C1C1C?style=flat&logo=langchain&logoColor=white">
+</p>
+
+| Category | Tools |
+| --- | --- |
+| Programming Languages | Python, SQL, JavaScript, TypeScript |
+| Generative AI & LLMs | LLM integration, prompt engineering, RAG, embeddings, structured outputs, LLM evaluation, guardrails |
+| AI Frameworks & Agentic AI | LangChain, LangGraph, LangSmith, tool calling, agentic workflows, Ollama |
+| Backend & APIs | Node.js, Express.js, FastAPI, NestJS, REST APIs, Swagger/OpenAPI, SSE |
+| Frontend | React.js |
+| Databases & Vector Stores | MongoDB, PostgreSQL, Redis, ChromaDB |
+| DevOps & Tools | Git, GitHub, GitHub Actions, Docker |
+| Testing | Vitest, pytest |
+
+## Selected builds
+
+**[TalentIQ AI Assistant](https://github.com/coughlmao/TalentIQ-AI-Assistant-LangGraph-FastAPI)** — A standalone AI backend for AI-assisted debugging:
+intent routing, context prep, retrieval, tool execution, and streamed Gemini
+responses, with a code-execution API for real program output.
+
+**[Talent IQ Interview Platform](https://github.com/coughlmao/MERN-Interview-Platform-talent-IQ)** — A live coding interview platform with video
+calls, chat, and sandboxed code execution, built for smooth
+real-time sessions.
+
+**[Task Manager](https://github.com/Neeraj111010/Task-Manager)** — A collaborative team app for assigning tasks, tracking progress,
+and generating reports, with JWT authentication and role-based access control.
 
 ## Selected OSS work
 
@@ -40,51 +85,6 @@ localization, and edge cases that only show up in production.
 | **[saloni-garg/AgentLab](https://github.com/saloni-garg/AgentLab)** | TEAMSCALE environment aliases and a replay/analysis figure in the README. | [#9](https://github.com/saloni-garg/AgentLab/pull/9) · [#5](https://github.com/saloni-garg/AgentLab/pull/5) |
 | **[aplicy-com/guarded-trader](https://github.com/aplicy-com/guarded-trader)** | Markdown link checking in CI. | [#12](https://github.com/aplicy-com/guarded-trader/pull/12) |
 | **[tokibito/django-tasks-cloud-tasks](https://github.com/tokibito/django-tasks-cloud-tasks)** | Publish workflow and CI/lint/Windows alignment with the project family. | [#42](https://github.com/tokibito/django-tasks-cloud-tasks/pull/42) · [#36](https://github.com/tokibito/django-tasks-cloud-tasks/pull/36) |
-
-## Selected builds
-
-**[TalentIQ AI Assistant](https://github.com/coughlmao/TalentIQ-AI-Assistant-LangGraph-FastAPI)** — A standalone AI backend for AI-assisted debugging:
-intent routing, context prep, retrieval, tool execution, and streamed Gemini
-responses, with a code-execution API for real program output.
-
-**[Talent IQ Interview Platform](https://github.com/coughlmao/MERN-Interview-Platform-talent-IQ)** — A live coding interview platform with video
-calls, chat, and sandboxed code execution, built for smooth
-real-time sessions.
-
-**[Task Manager](https://github.com/Neeraj111010/Task-Manager)** — A collaborative team app for assigning tasks, tracking progress,
-and generating reports, with JWT authentication and role-based access control.
-
-## Toolbox
-
-A quick map of the stack I reach for.
-
-<p align="center">
-  <img alt="Python" height="22" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
-  <img alt="FastAPI" height="22" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white">
-  <img alt="NestJS" height="22" src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white">
-  <img alt="Node.js" height="22" src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white">
-  <img alt="Express" height="22" src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white">
-  <img alt="React" height="22" src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61dafb">
-  <img alt="TypeScript" height="22" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white">
-  <img alt="MongoDB" height="22" src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white">
-  <img alt="PostgreSQL" height="22" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white">
-  <img alt="Redis" height="22" src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white">
-  <img alt="Docker" height="22" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">
-  <img alt="GitHub Actions" height="22" src="https://img.shields.io/badge/GitHub%20Actions-20232A?style=flat&logo=githubactions&logoColor=white">
-  <img alt="LangGraph" height="22" src="https://img.shields.io/badge/LangGraph-1C1C1C?style=flat">
-  <img alt="LangChain" height="22" src="https://img.shields.io/badge/LangChain-1C1C1C?style=flat">
-</p>
-
-| Category | Tools |
-| --- | --- |
-| Programming Languages | Python, SQL, JavaScript, TypeScript |
-| Generative AI & LLMs | LLM integration, prompt engineering, RAG, embeddings, structured outputs, LLM evaluation, guardrails |
-| AI Frameworks & Agentic AI | LangChain, LangGraph, LangSmith, tool calling, agentic workflows, Ollama |
-| Backend & APIs | Node.js, Express.js, FastAPI, NestJS, REST APIs, Swagger/OpenAPI, SSE |
-| Frontend | React.js |
-| Databases & Vector Stores | MongoDB, PostgreSQL, Redis, ChromaDB |
-| DevOps & Tools | Git, GitHub, GitHub Actions, Docker |
-| Testing | Vitest, pytest |
 
 ## Recognition
 
