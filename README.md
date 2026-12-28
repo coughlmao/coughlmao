@@ -41,6 +41,9 @@ A quick map of the stack I reach for.
   <img alt="PostgreSQL" height="22" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white">
   <img alt="Redis" height="22" src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white">
   <img alt="Docker" height="22" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">
+  <img alt="Ollama" height="22" src="https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white">
+  <img alt="LangGraph" height="22" src="https://img.shields.io/badge/LangGraph-1C1C1C?style=flat&logo=langgraph&logoColor=7FC8FF">
+  <img alt="LangChain" height="22" src="https://img.shields.io/badge/LangChain-1C1C1C?style=flat&logo=langchain&logoColor=7FC8FF">
   <img alt="GitHub Actions" height="22" src="https://img.shields.io/badge/GitHub%20Actions-20232A?style=flat&logo=githubactions&logoColor=2088FF">
   <img alt="Git" height="22" src="https://img.shields.io/badge/Git-F03C2E?style=flat&logo=git&logoColor=white">
   <img alt="GitHub" height="22" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white">
