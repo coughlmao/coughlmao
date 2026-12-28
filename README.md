@@ -1,30 +1,57 @@
+<p align="center">
+  <img src="assets/banner-job.svg" alt="Mohit Anand — Software Engineer, AI and Full-Stack" width="100%">
+</p>
+
 <div align="center">
 
 # Mohit Anand
 
-**AI & full-stack developer** — agentic backends, real-time products, and the
-reliability work around them.
+**Software Engineer — AI & Full-Stack**
 
 Kerala, India · [Portfolio](https://coughlmao.github.io/Portfolio-Website) ·
 [LinkedIn](https://www.linkedin.com/in/mohit-anand-560698231) ·
 [Email](mailto:anandm.mohit@gmail.com)
 
-339 contributions in the last year · 30 OSS items tracked · 25 completed · 5 in review
+![contributions](https://img.shields.io/badge/339-contributions-blue?style=flat-square)
+![OSS items](https://img.shields.io/badge/30-OSS%20items-green?style=flat-square)
+![completed](https://img.shields.io/badge/25-completed-blue?style=flat-square)
+![in review](https://img.shields.io/badge/5-in%20review-yellow?style=flat-square)
+![projects](https://img.shields.io/badge/13-projects-purple?style=flat-square)
 
 </div>
+
+> **Looking for:** a first software engineering role at a startup where I can own
+> features, work close to users, and ship AI/full-stack products end to end.
 
 I like the space between a demo and a deploy: LangGraph orchestration, retrieval,
 tool execution, streaming responses, and the unglamorous parts that make an agent
 useful — evaluation, persistence, retries, and CI.
 
-> **Now (Dec 2026):** documentation architecture and evaluator fixes in Stickler,
-> logger/idempotency work in AWS Lambda Powertools, and localization for agent
-> memory services. Five items are in review; the rest are done.
+## What I bring
 
-## Selected open-source work
+- **AI/agentic systems** — intent routing, RAG, tool execution, streaming, tracing, and evaluation for real workloads.
+- **Full-stack product builds** — real-time video/chat, collaborative code editing, auth, background jobs, and production deployments.
+- **Production discipline** — tests, CI, error handling, docs, and operational fixes that outlast the demo.
+- **Open-source execution** — 25 completed items across 13 repositories, including docs, CI, localization, and policy work.
+
+## Selected builds
+
+| Project | What it is |
+| --- | --- |
+| **[TalentIQ AI Assistant](https://github.com/coughlmao/TalentIQ-AI-Assistant-LangGraph-FastAPI)** | FastAPI + LangGraph + Gemini backend with intent routing, RAG, tool execution, SSE streaming, and LangSmith tracing. Built for AI-assisted debugging with real program output. |
+| **[Talent IQ Interview Platform](https://github.com/coughlmao/MERN-Interview-Platform-talent-IQ)** | Real-time video, chat, and collaborative Monaco coding sessions with automated code execution; Clerk auth, Stream, Inngest, and a TypeScript migration. Also built on the FARM stack. |
+| **[Scout](https://github.com/Neeraj111010/Scout)** (with Neeraj) | Candidate and opportunity evaluation, semantic preferences, durable SQLite monitoring, and a runner/scheduler. |
+| **[Task Manager](https://github.com/Neeraj111010/Task-Manager)** (with Neeraj) | Full-stack task management with authentication, collaboration, progress tracking, and reports. |
+| **[AgentLab](https://github.com/coughlmao/AgentLab)** (with Saloni) | A reproducible lab for multi-agent LLM scaling: experiments, calibration gates, replay, and auditable analyses. |
+
+Also: [MERN Chat](https://github.com/coughlmao/MERN-Chat-Application) (real-time chat/video),
+[Web3 HackOn](https://github.com/coughlmao/Web3-HackOn) (crowdfunding dApp),
+[BaroBuddy](https://github.com/coughlmao/BaroBuddy) (sensor simulation and detection).
+
+## Open-source work
 
 My OSS Contributions board tracks issues and pull requests across the projects I
-work on.
+work on. As of Dec 2026: 30 items tracked, 25 completed, 5 in review.
 
 | Project | Work | Status |
 | --- | --- | --- |
@@ -65,20 +92,6 @@ Selected merged PRs: [#846](https://github.com/awslabs/stickler/pull/846) ·
 [#36](https://github.com/tokibito/django-tasks-cloud-tasks/pull/36) ·
 [#260](https://github.com/MysterionRise/pubchem-finder/pull/260)
 
-## Selected builds
-
-| Project | What it is |
-| --- | --- |
-| **[TalentIQ AI Assistant](https://github.com/coughlmao/TalentIQ-AI-Assistant-LangGraph-FastAPI)** | FastAPI + LangGraph + Gemini backend with intent routing, RAG, tool execution, SSE streaming, and LangSmith tracing. Built for AI-assisted debugging with real program output. |
-| **[Talent IQ Interview Platform](https://github.com/coughlmao/MERN-Interview-Platform-talent-IQ)** | Real-time video, chat, and collaborative Monaco coding sessions with automated code execution; Clerk auth, Stream, Inngest, and a TypeScript migration. Also built on the FARM stack. |
-| **[Scout](https://github.com/Neeraj111010/Scout)** (with Neeraj) | Candidate and opportunity evaluation, semantic preferences, durable SQLite monitoring, and a runner/scheduler. |
-| **[Task Manager](https://github.com/Neeraj111010/Task-Manager)** (with Neeraj) | Full-stack task management with authentication, collaboration, progress tracking, and reports. |
-| **[AgentLab](https://github.com/coughlmao/AgentLab)** (with Saloni) | A reproducible lab for multi-agent LLM scaling: experiments, calibration gates, replay, and auditable analyses. |
-
-Also: [MERN Chat](https://github.com/coughlmao/MERN-Chat-Application) (real-time chat/video),
-[Web3 HackOn](https://github.com/coughlmao/Web3-HackOn) (crowdfunding dApp),
-[BaroBuddy](https://github.com/coughlmao/BaroBuddy) (sensor simulation and detection).
-
 ## Experience
 
 **Software Developer (Intern)** — Fincyn Ltd · London, UK (Remote) · Jan 2025 – Jun 2025
@@ -110,6 +123,6 @@ Coursework: Data Structures, Computer System Architecture, Cloud Security, Softw
 
 ## Get in touch
 
-Open to collaboration and roles in AI/backend and full-stack engineering.
+Open to collaboration and first software engineering roles in AI/backend and full-stack engineering.
 [Email](mailto:anandm.mohit@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohit-anand-560698231) ·
 [Portfolio](https://coughlmao.github.io/Portfolio-Website) · [GitHub](https://github.com/coughlmao)
