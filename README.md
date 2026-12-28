@@ -126,3 +126,8 @@ Coursework: Data Structures, Computer System Architecture, Cloud Security, Softw
 Open to collaboration and first software engineering roles in AI/backend and full-stack engineering.
 [Email](mailto:anandm.mohit@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohit-anand-560698231) ·
 [Portfolio](https://coughlmao.github.io/Portfolio-Website) · [GitHub](https://github.com/coughlmao)
+
+---
+
+**Other README versions:** [OSS maintainer](variants/oss-maintainer.md) ·
+[Freelance](variants/freelance.md)
