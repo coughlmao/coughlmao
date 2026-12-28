@@ -24,7 +24,7 @@ doesn't stall, and failure paths that are explicit.
 
 ## Open-source work
 
-| Project | Contributions | Pull requests |
+| Project | Contributions | Links |
 | --- | --- | --- |
 | **[awslabs/stickler](https://github.com/awslabs/stickler)** | Documentation architecture — configuration chooser, schema-path defaults, comparator guides, API reference, and index routing — plus evaluator fixes for tolerance, LLM-judge behavior, and empty-decision scoring. | [#846](https://github.com/awslabs/stickler/pull/846) · [#761](https://github.com/awslabs/stickler/pull/761) · [#760](https://github.com/awslabs/stickler/pull/760) · [#759](https://github.com/awslabs/stickler/pull/759) · [#758](https://github.com/awslabs/stickler/pull/758) · [#757](https://github.com/awslabs/stickler/pull/757) · [#641](https://github.com/awslabs/stickler/pull/641) · open [#764](https://github.com/awslabs/stickler/pull/764) · [#762](https://github.com/awslabs/stickler/pull/762) · [#756](https://github.com/awslabs/stickler/pull/756) |
 | **[aws-powertools/powertools-lambda-python](https://github.com/aws-powertools/powertools-lambda-python)** | Logger buffering when a trace ID is missing, Redis idempotency retries, and preserving `setLevel` across sampled invocations. | [#8865](https://github.com/aws-powertools/powertools-lambda-python/pull/8865) · [#8736](https://github.com/aws-powertools/powertools-lambda-python/pull/8736) · open [#9048](https://github.com/aws-powertools/powertools-lambda-python/pull/9048) |
